@@ -42,22 +42,16 @@ Run the script:
 sudo ./install.sh
 ```
 
-By default, the script installs the Stable Release (LTS). You can specify another version using the -v argument, followed by the desired release name:
-
-```
-# This will install the Unstable Release
-sudo ./install.sh -v unstable
-
-# This will install the Development Release
-sudo ./install.sh -v dev
-```
-
 Follow the instructions printed in the terminal.
 
-Note that the default database name and user created are:
+## Parameters
 
-- Database name: `limesurvey_db`
-- Database username: `limesurvey_user`
+The script accept the following parameters:
+
+- -h: Display help text.
+- -v: Set the version to install (lts, unstable or dev). Default (recommended): lts.
+- -db: Set the database name. Default: limesurvey_db.
+- -u: Set the database username. Default: limesurvey_user.
 
 ## Running the web installer
 
