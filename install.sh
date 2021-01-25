@@ -3,13 +3,13 @@
 
 usage="LimeSurvey CE installer for GNU/Linux
 
-Usage: $(basename "$0") [-h]  [-v n]
+Usage: $(basename "$0") [-h]  [-v release_name] [-db db_name] [-u db_username]
 
 Where:
 	-h	Display this help text.
 	-v	Set the version to install (lts, unstable or dev). Default (recommended): lts.
 	-db Set the database name. Default: limesurvey_db.
-	-u	Set the database username. Default: limesurvey_user"
+	-u	Set the database username. Default: limesurvey_user."
 
 version=lts
 db_name=limesurvey_db
