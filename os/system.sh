@@ -1,7 +1,7 @@
 #!/bin/bash
 # LimeSurvey CE Installer
 
-version=$OPTARG
+version=$1
 
 . /etc/os-release
 os="$NAME $VERSION_ID"

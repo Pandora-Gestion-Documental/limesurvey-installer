@@ -1,7 +1,7 @@
 #!/bin/bash
 # LimeSurvey CE 3.25.8 (LTS) Ubuntu 18.04 Installer
 
-version=$OPTARG
+version=$1
 zip=${version##*/}
 
 # Updating and upgrading software

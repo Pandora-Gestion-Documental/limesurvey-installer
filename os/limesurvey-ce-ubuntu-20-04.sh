@@ -1,7 +1,7 @@
 #!/bin/bash
 # LimeSurvey CE Ubuntu 20.04 Installer
 
-version=$OPTARG
+version=$1
 zip=${version##*/}
 
 # Updating and upgrading software
