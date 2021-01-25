@@ -32,15 +32,15 @@ done
 shift $((OPTIND - 1))
 
 case $version in
-	LTS)
+	lts)
 		printf "Installing LimeSurvey CE LTS...\n"
 		chmod +x ./os/system.sh
 		/bin/bash ./os/system.sh 'https://download.limesurvey.org/lts-releases/limesurvey3.25.8+210118.zip';;
-	Unstable)
+	unstable)
 		printf "Installing LimeSurvey CE Unstable Release...\n"
 		chmod +x ./os/system.sh
 		/bin/bash ./os/system.sh 'https://download.limesurvey.org/latest-stable-release/limesurvey4.3.34+210119.zip';;
-	Dev)
+	dev)
 		printf "LimeSurvey CE Development Release...\n"
 		chmod +x ./os/system.sh
 		/bin/bash ./os/system.sh 'https://download.limesurvey.org/unstable-releases/limesurvey4.4.0-RC4+210120.zip';;

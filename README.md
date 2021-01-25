@@ -46,10 +46,10 @@ By default, the script installs the Stable Release (LTS). You can specify anothe
 
 ```
 # This will install the Unstable Release
-sudo ./install.sh -v Unstable
+sudo ./install.sh -v unstable
 
 # This will install the Development Release
-sudo ./install.sh -v Dev
+sudo ./install.sh -v dev
 ```
 
 Follow the instructions printed in the terminal.
