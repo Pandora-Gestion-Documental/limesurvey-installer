@@ -51,7 +51,7 @@ Notice that the default database name and user created are:
 
 ## Running the web installer
 
-The script will prompt you to run the web installer in order to complete the installation. To do so, open your browser and type `<your-host>/administration/admin` in the address bar. `<yout-host>` is `localhost`, if you're installing LimeSurvey CE in a local machine; or the IP address if you're doing a remote installation.
+The script will prompt you to run the web installer in order to complete the installation. To do so, open your browser and type `<your-host>/limesurvey/admin` in the address bar. `<yout-host>` is `localhost`, if you're installing LimeSurvey CE in a local machine; or the IP address if you're doing a remote installation.
 
 Follow the instructions provided by the web installer to finish the process.
 
