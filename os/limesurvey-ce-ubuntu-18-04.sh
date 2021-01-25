@@ -3,6 +3,8 @@
 
 version=$1
 zip=${version##*/}
+db_name=$2
+db_username=$3
 
 # Updating and upgrading software
 apt update -y
@@ -16,11 +18,11 @@ apt install -y mysql-server
 sudo mysql_secure_installation
 
 # Create database
-echo "Choose the password for the database 'limesurvey' user:"
+echo "Choose the password for the limesurvey database user:"
 read password
-mysql -h localhost -u root -p -e "CREATE DATABASE limesurvey_db"
-mysql -h localhost -u root -p -e "CREATE USER 'limesurvey_user'@'localhost' IDENTIFIED BY '$password';"
-mysql -h localhost -u root -p -e "GRANT ALL PRIVILEGES ON limesurvey_db.* TO 'limesurvey_user'@'localhost';"
+mysql -h localhost -u root -p -e "CREATE DATABASE $db_name"
+mysql -h localhost -u root -p -e "CREATE USER '$db_username'@'localhost' IDENTIFIED BY '$password';"
+mysql -h localhost -u root -p -e "GRANT ALL PRIVILEGES ON $db_name.* TO '$db_username'@'localhost';"
 mysql -h localhost -u root -p -e "FLUSH PRIVILEGES;"
 
 # Install PHP 7.4 and required modules
