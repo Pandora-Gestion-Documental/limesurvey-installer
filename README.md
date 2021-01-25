@@ -46,7 +46,7 @@ Follow the instructions printed in the terminal.
 
 ## Parameters
 
-The script accept the following parameters:
+The script accepts the following parameters:
 
 | Parameter | Description                                                                    |
 | --------- | ------------------------------------------------------------------------------ |
