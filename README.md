@@ -2,13 +2,13 @@
 
 This script automates the installation of the **open source asurvey tool LimeSurvey Community Edition**, along with all the required third party components. At the end you should get LimeSurvey CE running in a LAMP (GNU/Linux, Apache, MySQL and PHP) environment. Some manual tasks will be needed during the process.
 
-Currently it only works with the Stable (LTS) Release: 3.25.8.
-
 The code is licensed under the GNU General Public License v3.0. Feel free to adapt the script for your needs!
 
 ## Requirements
 
-This script is intended for a fresh Ubuntu 18.04 LTS install and may not work properly in other environments.
+These are the GNU/Linux distributions currently supported:
+
+- Ubuntu: 16.04, 18.04.
 
 Note that you will have to run a web installer to complete the install.
 
@@ -42,9 +42,19 @@ Run the script:
 sudo ./install.sh
 ```
 
+By default, the script installs the Stable Release (LTS). You can specify another version using the -v argument, followed by the desired release name:
+
+```
+# This will install the Unstable Release
+sudo ./install.sh -v Unstable
+
+# This will install the Development Release
+sudo ./install.sh -v Dev
+```
+
 Follow the instructions printed in the terminal.
 
-Notice that the default database name and user created are:
+Note that the default database name and user created are:
 
 - Database name: `limesurvey_db`
 - Database username: `limesurvey_user`
