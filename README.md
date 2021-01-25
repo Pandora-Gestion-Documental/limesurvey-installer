@@ -48,10 +48,12 @@ Follow the instructions printed in the terminal.
 
 The script accept the following parameters:
 
-- -h: Display help text.
-- -v: Set the version to install (lts, unstable or dev). Default (recommended): lts.
-- -db: Set the database name. Default: limesurvey_db.
-- -u: Set the database username. Default: limesurvey_user.
+| Parameter | Description                                                                    |
+| --------- | ------------------------------------------------------------------------------ |
+| -h        | Display help text.                                                             |
+| -v        | Set the version to install (lts, unstable or dev). Default (recommended): lts. |
+| -db       | Set the database name. Default: limesurvey_db.                                 |
+| -u        | Set the database username. Default: limesurvey_user.                           |
 
 ## Running the web installer
 
