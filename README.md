@@ -1,6 +1,6 @@
 # LimeSurvey CE GNU/Linux Installer
 
-This script automates the installation of the **open source asurvey tool LimeSurvey Community Edition**, along with all the required third party components. At the end you should get LimeSurvey CE running in a LAMP (GNU/Linux, Apache, MySQL and PHP) environment. Some manual tasks will be needed during the process.
+This script automates the installation of the **open source survey tool LimeSurvey Community Edition**, along with all the required third party components. At the end you should get LimeSurvey CE running in a LAMP (GNU/Linux, Apache, MySQL and PHP) environment. Some manual tasks will be needed during the process.
 
 The code is licensed under the GNU General Public License v3.0. Feel free to adapt the script for your needs!
 
