@@ -46,11 +46,11 @@ case $version in
 	lts)
 		printf "Installing LimeSurvey CE LTS...\n"
 		chmod +x ./os/system.sh
-		/bin/bash ./os/system.sh 'https://download.limesurvey.org/lts-releases/limesurvey3.25.17+210309.zip' $db_name $db_user;;
+		/bin/bash ./os/system.sh 'https://download.limesurvey.org/lts-releases/limesurvey3.25.18+210316.zip' $db_name $db_user;;
 	unstable)
 		printf "Installing LimeSurvey CE Unstable Release...\n"
 		chmod +x ./os/system.sh
-		/bin/bash ./os/system.sh 'https://download.limesurvey.org/latest-stable-release/limesurvey4.4.12+210308.zip' $db_name $db_user;;
+		/bin/bash ./os/system.sh 'https://download.limesurvey.org/latest-stable-release/limesurvey4.4.13+210315.zip' $db_name $db_user;;
 	dev)
 		printf "LimeSurvey CE Development Release...\n"
 		chmod +x ./os/system.sh
