@@ -46,15 +46,15 @@ case $version in
 	lts)
 		printf "Installing LimeSurvey CE LTS...\n"
 		chmod +x ./os/system.sh
-		/bin/bash ./os/system.sh 'https://download.limesurvey.org/lts-releases/limesurvey3.26.1+210427.zip' $db_name $db_user;;
+		/bin/bash ./os/system.sh 'https://download.limesurvey.org/lts-releases/limesurvey3.27.2+210608.zip' $db_name $db_user;;
 	unstable)
 		printf "Installing LimeSurvey CE Unstable Release...\n"
 		chmod +x ./os/system.sh
-		/bin/bash ./os/system.sh 'https://download.limesurvey.org/latest-stable-release/limesurvey4.5.2+210426.zip' $db_name $db_user;;
+		/bin/bash ./os/system.sh 'https://download.limesurvey.org/latest-stable-release/limesurvey5.0.3+210609.zip' $db_name $db_user;;
 	dev)
 		printf "LimeSurvey CE Development Release...\n"
 		chmod +x ./os/system.sh
-		/bin/bash ./os/system.sh 'https://download.limesurvey.org/unstable-releases/limesurvey4.4.0-RC4+210120.zip' $db_name $db_user;;
+		/bin/bash ./os/system.sh 'https://download.limesurvey.org/latest-stable-release/limesurvey5.0.3+210609.zip' $db_name $db_user;;
 	*)
 		echo "\033[1;31mPlease enter a valid version (LTS, Unstable or Dev).\033[0m\n";;
 esac
